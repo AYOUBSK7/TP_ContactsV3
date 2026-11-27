@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Contacts V3</string>
+
+    <!-- Titres des écrans -->
+    <string name="titre_liste">Mes contacts</string>
+    <string name="titre_detail">Détail du contact</string>
+    <string name="titre_carte">Position du contact</string>
+
+    <!-- Liste -->
+    <string name="hint_filtre">Rechercher (nom, prénom, téléphone)</string>
+    <string name="nom_complet">%1$s %2$s</string>
+    <string name="liste_vide">Aucun contact ne correspond à la recherche</string>
+    <string name="desc_photo">Photo du contact</string>
+
+    <!-- Détail -->
+    <string name="label_nom">Nom *</string>
+    <string name="label_prenom">Prénom *</string>
+    <string name="label_telephone">Téléphone *</string>
+    <string name="label_email">E-mail</string>
+    <string name="label_latitude">Latitude</string>
+    <string name="label_longitude">Longitude</string>
+    <string name="btn_appeler">Appeler</string>
+    <string name="btn_email">E-mail</string>
+    <string name="btn_galerie">Galerie</string>
+    <string name="btn_camera">Caméra</string>
+    <string name="btn_carte">Voir sur la carte</string>
+    <string name="btn_ouvrir_maps">Ouvrir dans Google Maps</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="btn_annuler">Annuler</string>
+
+    <!-- Messages -->
+    <string name="msg_champ_obligatoire">Champ obligatoire</string>
+    <string name="msg_email_invalide">Adresse e-mail invalide</string>
+    <string name="msg_latitude_invalide">Latitude invalide : nombre entre -90 et 90</string>
+    <string name="msg_longitude_invalide">Longitude invalide : nombre entre -180 et 180</string>
+    <string name="msg_contact_enregistre">Contact enregistré</string>
+    <string name="msg_contact_introuvable">Contact introuvable</string>
+    <string name="msg_enregistrer_avant_carte">Coordonnées modifiées : enregistrez le contact avant de voir la carte</string>
+    <string name="msg_aucune_application">Aucune application compatible</string>
+    <string name="msg_photo_annulee">Aucune photo sélectionnée</string>
+    <string name="msg_photo_erreur">Impossible de charger la photo</string>
+    <string name="msg_camera_refusee">Permission caméra refusée</string>
+    <string name="msg_camera_indisponible">Aucune caméra disponible</string>
+    <string name="msg_pas_de_position">%1$s %2$s n\'a pas de position GPS valide.\nAjoutez une latitude et une longitude dans le détail du contact.</string>
+</resources>

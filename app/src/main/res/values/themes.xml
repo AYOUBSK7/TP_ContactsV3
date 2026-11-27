@@ -1,0 +1,12 @@
+<resources>
+    <!-- Thème clair uniquement : les couleurs de texte choisies restent lisibles sur fond clair -->
+    <style name="Theme.ContactsV3" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/violet</item>
+        <item name="colorPrimaryVariant">@color/violet_fonce</item>
+        <item name="colorOnPrimary">@color/blanc</item>
+        <item name="colorSecondary">@color/violet</item>
+        <item name="colorOnSecondary">@color/blanc</item>
+        <item name="android:statusBarColor">@color/violet_fonce</item>
+        <item name="android:windowBackground">@color/gris_fond</item>
+    </style>
+</resources>
